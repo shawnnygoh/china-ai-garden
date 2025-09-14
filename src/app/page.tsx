@@ -96,7 +96,7 @@ function UI() {
         boxShadow: '0 0 20px rgba(74, 74, 255, 0.2)'
       }}>
         <h1 style={{ fontSize: '1.5em', margin: 0, fontWeight: 'bold' }}>
-          Breaking Walls, Nurturing a Garden
+          Breaking Walls & Nurturing a Garden
         </h1>
         <p style={{ margin: '5px 0 0 0' }}>
           Right click to interact | WASD: Move | Mouse: Look | Shift: Sprint

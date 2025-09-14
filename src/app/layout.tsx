@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "China AI Exhibition",
-  description: "Explore AI development in China",
+  title: "Breaking Walls and Nurturing a Garden: Charting China's Path to a Self-Reliant AI Ecosystem",
+  description: "Explore the journey of AI development in China",
 };
 
 export default function RootLayout({

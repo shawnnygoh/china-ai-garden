@@ -642,8 +642,8 @@ function InteractiveRoot({ root, treeScale, treeConfig }: {
             color: '#00b4ff' 
         },
         { 
-            id: 'kimi',
-            name: 'Kimi K2', 
+            id: 'moonshot',
+            name: 'MoonShot AI', 
             title: 'Alibaba-backed Moonshot’s Open-Weight AI Breakthrough', 
             description: 'Open-weight trillion-parameter model enabling accessible, cost-efficient AI development.',
             details: [
